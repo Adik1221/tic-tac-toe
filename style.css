@@ -3,7 +3,7 @@ body {
     place-items: center;
     min-height: 100dvh;
     margin: 0;
-    background: #000000;
+    background: #0e111b;
     color: white;
     font-family: sans-serif;
 }
@@ -14,6 +14,7 @@ section {
     border: 2px solid white;
     border-radius: 16px;
     background-color: #000000;
+    box-shadow: 10px 10px 10px #000000;
 }
 
 p, h2 {
