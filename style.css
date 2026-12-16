@@ -1,0 +1,86 @@
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100dvh;
+    margin: 0;
+    background: #000000;
+    color: white;
+    font-family: sans-serif;
+}
+
+section {
+    padding: 64px;
+    padding-top: 16px;
+    border: 2px solid white;
+    border-radius: 16px;
+    background-color: #000000;
+}
+
+p, h2 {
+    color: white;
+    text-align: center;
+}
+
+.main-game{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    width: fit-content;
+    gap: 10px;
+}
+
+.input {
+    height: 4em;
+    width: 4em;
+    border: 2px solid white;
+    border-radius: 1rem;
+    background-color: #000000;
+}
+
+.empty:hover {
+    background-color: white;
+}
+
+.redObject {
+    width: 100%;
+    height: 100%;
+    stroke: red;
+    stroke-width: 12;
+    stroke-linecap: round;
+}
+
+.BlueObject {
+    width: 100%;
+    height: 100%;
+    stroke: blue;
+    stroke-width: 12;
+}
+
+#showTurn {
+    color: red;
+    font-weight: bold;
+}
+
+.blue {
+    color: blue !important;
+}
+
+button {
+    display: block;
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    border-radius: 1rem;
+    font-size: 1.2rem;
+    margin: 32px auto 0;
+    padding: 8px 24px;
+}
+
+button:hover {
+    color: black;
+    background-color: #ffffff;
+}
+
+.title {
+    padding-bottom: 64px;
+}
